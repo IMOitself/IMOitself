@@ -32,17 +32,21 @@
 
 <br>
 
-| **NOVEMBER**<br> `🚫` `no game` |
+| **DECEMBER**<br> `❔` `no theme yet` |
 | :-----: |
-[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/Tamarack.svg)](https://github.com/IMOitself/tamarack)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/meron.svg)](https://github.com/IMOitself/meron)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/unfinished-useless-game.svg)](https://github.com/IMOitself/godot-game-idk)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/prompt-faster.svg)](https://github.com/IMOitself/prompt-faster)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/absolute-universe-readlist.svg)](https://github.com/IMOitself/absolute-universe-readlist)
+```ruby
+ᴘʀᴏᴊᴇᴄᴛꜱ ᴄᴏᴍɪɴɢ ꜱᴏᴏɴ... ʟɪᴋᴇ ʀᴇᴀʟʟʏ ʀᴇᴀʟʟʏ ꜱᴏᴏɴ :ᴅ
+```
 
 <details>
 <summary>
 <h2><code>see last personal projects</code><h2>
 </summary>
 
-| **OCTOBER**<br> `🤖` `agentic` |
+| **NOVEMBER**<br> `🚫` `no game` |
 | :-----: |
+[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/Tamarack.svg)](https://github.com/IMOitself/tamarack)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/meron.svg)](https://github.com/IMOitself/meron)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/unfinished-useless-game.svg)](https://github.com/IMOitself/godot-game-idk)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/prompt-faster.svg)](https://github.com/IMOitself/prompt-faster)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/absolute-universe-readlist.svg)](https://github.com/IMOitself/absolute-universe-readlist)
+| **OCTOBER**<br> `🤖` `agentic` |
 [![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/HandDrop.svg)](https://github.com/IMOitself/HandDrop)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/picoCTF26-writeups.svg)](https://github.com/IMOitself/picoCTF26-writeups)
 | **SEPTEMBER**<br> `🫠` `sleepless` |
 [![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/obs-scene-switcher.svg)](https://github.com/IMOitself/obs-scene-switcher)
