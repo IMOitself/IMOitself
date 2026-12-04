@@ -32,7 +32,7 @@
 
 <br>
 
-| **DECEMBER**<br> `❔` `no theme yet` |
+| **DECEMBER**<br> `🏅` `certified` |
 | :-----: |
 ```ruby
 ᴘʀᴏᴊᴇᴄᴛꜱ ᴄᴏᴍɪɴɢ ꜱᴏᴏɴ... ʟɪᴋᴇ ʀᴇᴀʟʟʏ ʀᴇᴀʟʟʏ ꜱᴏᴏɴ :ᴅ
