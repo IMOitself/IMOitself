@@ -34,9 +34,7 @@
 
 | **DECEMBER**<br> `🏅` `certified` |
 | :-----: |
-```ruby
-ᴘʀᴏᴊᴇᴄᴛꜱ ᴄᴏᴍɪɴɢ ꜱᴏᴏɴ
-```
+[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/the-effort-project.svg)](https://github.com/IMOitself/the-effort-project)
 
 <details>
 <summary>
