@@ -34,7 +34,7 @@
 
 | **DECEMBER**<br> `🏅` `certified` |
 | :-----: |
-[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/the-effort-project.svg)](https://github.com/IMOitself/the-effort-project)
+[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/the-effort-project.svg)](https://github.com/IMOitself/the-effort-project)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/ASEANStarQuestCTF2026.svg)](https://github.com/IMOitself/ASEANStarQuestCTF2026)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/the-effort-project-files.svg)](https://github.com/IMOitself/the-effort-project-files)
 
 <details>
 <summary>
