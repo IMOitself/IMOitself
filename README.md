@@ -19,10 +19,9 @@
 <div align="left">
 
 ```ruby
-  
-  this profile is only for
-  motivation and quick links.
-  not for pleasing anyone :D
+
+     some changes soon
+            •ᴗ•
   
 ```
 
@@ -32,17 +31,17 @@
 
 <br>
 
-| **DECEMBER**<br> `🏅` `certified` |
-| :-----: |
-[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/the-effort-project.svg)](https://github.com/IMOitself/the-effort-project)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/ASEANStarQuestCTF2026.svg)](https://github.com/IMOitself/ASEANStarQuestCTF2026)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/the-effort-project-files.svg)](https://github.com/IMOitself/the-effort-project-files)
+
 
 <details>
 <summary>
-<h2><code>see last personal projects</code><h2>
+<h2><code>SEE LAST PERSONAL PROJECTS</code><h2>
 </summary>
 
-| **NOVEMBER**<br> `🚫` `no game` |
+| **DECEMBER**<br> `🏅` `certified` |
 | :-----: |
+[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/the-effort-project.svg)](https://github.com/IMOitself/the-effort-project)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/ASEANStarQuestCTF2026.svg)](https://github.com/IMOitself/ASEANStarQuestCTF2026)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/the-effort-project-files.svg)](https://github.com/IMOitself/the-effort-project-files)
+| **NOVEMBER**<br> `🚫` `no game` |
 [![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/Tamarack.svg)](https://github.com/IMOitself/tamarack)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/meron.svg)](https://github.com/IMOitself/meron)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/unfinished-useless-game.svg)](https://github.com/IMOitself/godot-game-idk)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/prompt-faster.svg)](https://github.com/IMOitself/prompt-faster)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/absolute-universe-readlist.svg)](https://github.com/IMOitself/absolute-universe-readlist)
 | **OCTOBER**<br> `🤖` `agentic` |
 [![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/HandDrop.svg)](https://github.com/IMOitself/HandDrop)[![](https://raw.githubusercontent.com/IMOitself/personal-github-banner/master/mini-repo-banners/picoCTF26-writeups.svg)](https://github.com/IMOitself/picoCTF26-writeups)
