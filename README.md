@@ -31,7 +31,9 @@
 
 <br>
 
-
+| **PREDICTIONS**<br> `•ᴗ•` |
+| :-----: |
+| • handmade art, animations, code will be valuable idk<br>• mobile programming will be popular (probably by ai)<br>• insane upcoming movies and animes but most of it will be mid (like last year)<br>• secret wars will suck<br>• beyond the spiderverse will suffer threequel curse<br>• a banger fresh film will be released<br>• another country will go to war irl<br>• price hike on an unexpected thing<br>• heavy ai regulations on an unexpected thing<br>• ai allegations on government stuff idk<br>• another music artist will be arrested<br>• songs about heat waves and crisis and stuff<br>• a banger minecraft video will revolutionize youtube again<br>• massive piracy takedowns<br>• more people will show on ur feed trying minecraft for the first time<br>• a new massive tech on phones thats never seen before<br>• cringe collaboration<br>• anime comeback<br>• another youtuber will make a film<br>• an ai provider will surpass the big 3 (chatgpt, gemini, claude)<br>• mechanical robots will be cheap and available to most people |
 
 <details>
 <summary>
